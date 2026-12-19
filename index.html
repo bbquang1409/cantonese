@@ -1,59 +1,148 @@
-<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="hk-build" content="3.3.0"><meta name="apple-mobile-web-app-title" content="Cantonese"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#f6faff"><title>Cantonese 香港 · V3.3</title></head><body>
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="hk-build" content="3.5.0"><meta name="apple-mobile-web-app-title" content="Cantonese"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#f6faff"><title>Cantonese 香港 · V3.5</title></head><body>
 <div id="hknum" lang="vi">
 <style>
-#hknum{color-scheme:light;max-width:470px;margin:auto;color:#102f52;background:#f6faff;font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--b:#105fc8;--p:#dfedff;overflow-wrap:anywhere;border-radius:20px}
-#hknum *{box-sizing:border-box}#hknum button,#hknum input{font:inherit;font-weight:600;color:#154977;background:white;border:1px solid #bfd5e9;min-height:48px;min-width:44px;border-radius:14px;padding:8px 10px;margin:0;touch-action:manipulation;cursor:pointer;white-space:normal;height:auto}
-#hknum button:active{transform:scale(.97)}#hknum button:disabled{opacity:.55;cursor:default}
-#hknum button.act{background:#105fc8;color:white;border-color:#105fc8}
-#hknum .bare{border:0;background:transparent;color:var(--b)}
-#hknum header,#hknum .line,#hknum footer{display:flex;align-items:center;justify-content:space-between;gap:8px}
-#hknum header{padding:6px 10px;font-size:14px;color:#365778}
-#hknum .bar{background:#d8e6f8;height:4px}#hknum .bar i{display:block;background:#1871de;height:100%}
-#hknum main{padding:16px clamp(12px,4%,22px) 6px;text-align:center;min-height:300px}
-#hknum h2{font-size:23px;line-height:1.22;color:#123759;letter-spacing:-.55px;margin:4px 0 12px;font-weight:700}
-#hknum p{margin:8px 0;text-align:left}#hknum b{font-weight:700}
-#hknum .jp{font-size:30px;line-height:1.25;color:#103862;font-weight:600;letter-spacing:1px}
-#hknum em{color:var(--b);font-style:normal}#hknum small{font-size:14px;line-height:1.4;color:#456583;display:block}
-#hknum .han{font:68px/1.28 "PingFang HK","Noto Sans CJK HK",sans-serif;color:#113960}
-#hknum .dots{display:flex;justify-content:center;gap:6px;margin:10px 0}
-#hknum .dots i{display:block;background:#1973dd;width:14px;height:14px;border-radius:50%}
-#hknum .line>*:not(svg){flex:1}#hknum .note{background:#e6f1ff;padding:11px 14px;border-radius:13px;margin:12px 0 4px;text-align:left;color:#173f68}
-#hknum .sheet{background:white;border-radius:15px;padding:12px 6px;margin:12px 0}
-#hknum .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
-#hknum .grid button{padding:8px 2px;font-size:16px}
-#hknum .on{background:#dcecff;border-color:#1168db;color:#074897}
-#hknum .t{display:block;margin:4px auto;width:72px;height:32px;max-width:100%}
-#hknum footer{padding:10px 12px 14px;align-items:stretch}#hknum footer button{min-height:54px;flex:1;padding:8px 4px}
-#hknum .wide{width:100%;margin-top:8px}#hknum .mid{text-align:center}
-#hknum .pad{position:relative;width:min(196px,80%);aspect-ratio:1;margin:10px auto;background:white;border:1px solid #aecbe8;border-radius:12px;overflow:hidden}
-#hknum .pad svg,#hknum canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
-#hknum canvas{cursor:crosshair}#hknum input{width:100%;font-size:22px;text-align:center;letter-spacing:1.5px}
-#hknum .good{color:#08654e}#hknum .bad{color:#924117}
-#hknum .tag{font-size:12px;font-weight:700;letter-spacing:1.5px;color:#155fae}
-#hknum #hkmsg{font-size:14px;padding:0 14px;text-align:center}#hknum .check{font-size:15px;margin:12px 0}
-#hknum .check>div{padding:8px 0;border-bottom:1px solid #d4e3f2}
-#hknum .check span{flex:1}
-#hknum details{margin:10px 0 0;text-align:left;background:#e6f1ff;border-radius:12px;padding:0 12px}
-#hknum summary{line-height:22px;min-height:46px;padding:12px 0;color:#1157aa;font-weight:600;cursor:pointer}
-#hknum details[open]{padding-bottom:12px}
-#hknum .grid button{min-height:52px}
-#hknum footer:empty{display:none}
-#hknum footer button[data-a=play]{background:#105fc8;color:white;border-color:#105fc8}
-#hknum footer button[data-a=speed]{flex:.65}
-#hknum footer:has([data-a=play]) button.act:not([data-a=play]){color:#104d94;background:#dfedff;border-color:#dfedff}
-#hknum footer{padding-bottom:calc(12px + env(safe-area-inset-bottom))}
-html,body{margin:0;background:#f6faff}#hknum{min-height:100dvh;max-width:540px;display:flex;flex-direction:column;border-radius:0;padding-top:env(safe-area-inset-top)}
-#hknum main{flex:1;display:flex;flex-direction:column;justify-content:center}
-#hknum footer{position:sticky;bottom:0;background:#f6faff;z-index:4;border-top:1px solid #d4e3f2}
-#hknum footer:not(:empty)+small{padding-bottom:env(safe-area-inset-bottom)!important}
-#hknum button{font-size:16px}#hknum #hkupdate{font-size:14px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--blue:#0963cf;--text:#143359;--muted:#516b87;--line:#d6e4f4;--soft:#e6f1ff;--safe:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:#e2edfa;color:var(--text);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+#hknum{height:100vh;height:100dvh;max-width:520px;margin:auto;display:flex;flex-direction:column;background:#f3f8ff;box-shadow:0 8px 60px #1644761c;overflow:hidden}
+button,input{font:inherit;min-width:44px;min-height:48px;border:1px solid var(--line);background:white;color:#174575;border-radius:15px;font-weight:600;cursor:pointer;padding:8px 12px;touch-action:manipulation}
+button:active{transform:scale(.975);filter:brightness(.94)}
+button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #f59f37;outline-offset:1px}
+button:disabled{opacity:.48;cursor:default}
+button.on,.note{background:var(--soft);color:#074a9c}button.on{border-color:#3283da}
+button.bare{border:none;color:var(--blue);background:transparent}
+header,nav,.line,.audio,.move,.tools,.rail{display:flex;align-items:center;gap:9px}
+header,nav,.rail{justify-content:space-between}
+.mast{padding:env(safe-area-inset-top) 20px 16px;color:white;background:linear-gradient(112deg,#124dac,#0979df 67%,#53abef);position:relative;isolation:isolate}
+.sky{position:absolute;right:0;bottom:0;width:41%;max-height:105px;z-index:-1}
+header{height:54px;font-weight:680;font-size:16px;letter-spacing:.15px}
+header button{background:transparent;border:none;color:white;padding:0;font-size:13px;min-height:44px}
+header b{font-size:18px;margin-right:6px}
+nav strong{display:block;font-size:25px;letter-spacing:-.6px;line-height:1.25}
+nav small{color:#e3f2ff;letter-spacing:1.4px;text-transform:uppercase;font-size:11px;font-weight:700;margin-bottom:3px}
+.rail{padding:6px 18px 3px;flex:none}
+#hkcap{font-size:14px;font-weight:600;line-height:1.25}
+.rail button{font-size:14px;padding:6px 2px;min-height:44px;color:var(--blue);background:transparent;border:none}
+.bar{height:4px;background:#d8e6f8;margin:0 18px;border-radius:10px;overflow:hidden;flex:none}
+.bar i{display:block;height:100%;background:#1076db;border-radius:10px}
+#hkstatus:not(:empty),#hkmsg:not(:empty){font-size:14px;text-align:center;padding:6px 12px;background:#fff2cb;color:#684813}
+main{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scroll-padding:14px;padding:16px 18px 20px;text-align:center;display:flex;flex-direction:column}
+main>*{flex:none}
+main:before,main:after{content:'';margin:auto}
+h2{margin:4px 0 14px;font-size:23px;line-height:1.24;letter-spacing:-.55px}
+p{margin:9px 0;text-align:left}
+small{display:block;color:var(--muted);font-size:14px;line-height:1.45}
+.mid{text-align:center}
+.jp{font-size:30px;font-weight:650;line-height:1.25;letter-spacing:1px}
+em{color:var(--blue);font-style:normal}
+.han{font:74px/1.28 "PingFang HK","Noto Sans CJK HK",sans-serif;color:#163a61}
+.dots{display:flex;justify-content:center;gap:6px;margin:8px}
+.dots i{background:#1973dd;width:11px;height:11px;border-radius:50%}
+.sheet,.note,.soundcard{padding:16px;margin:8px 0;border-radius:20px;text-align:center}
+.sheet,.soundcard{background:white;border:1px solid #dce9f9;box-shadow:0 5px 16px #13568f09}
+.note{text-align:left;padding:13px 16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0}
+.grid button{padding:10px 3px}
+.line>*:not(svg){flex:1;min-width:0}
+.line button{padding:8px 4px;font-size:15px}
+.t{display:block;margin:4px auto;width:72px;height:32px;max-width:100%}
+.wide{width:100%;margin-top:9px}
+.pad{position:relative;width:min(270px,78%,max(174px,32dvh));aspect-ratio:1;margin:12px auto;background:white;border:1px solid #b3cdea;border-radius:16px;overflow:hidden}
+.pad svg,canvas{position:absolute;inset:0;left:0;top:0;width:100%;height:100%;touch-action:none}
+canvas{cursor:crosshair}
+#hkhelp{margin-top:8px}
+input{width:100%;text-align:center;letter-spacing:1px;font-size:21px}
+.check{font-size:15px;margin:10px 0}
+.check>div{padding:8px 0;border-bottom:1px solid var(--line)}
+.good{color:#067357}.bad{color:#b33c23}
+details{margin-top:8px;text-align:left;background:var(--soft);border-radius:14px;padding:0 12px}
+summary{min-height:48px;padding:12px 0;color:#0759ae;font-weight:600;cursor:pointer}
+details[open]{padding-bottom:12px}
+.soundcard{margin:0 0 12px;padding:14px 16px 18px}
+.soundcard .han{font-size:clamp(62px,10dvh,94px);letter-spacing:5px}
+.soundcard .han span{color:#a1b7cf}
+.soundcard .tone{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:10px;padding-top:12px;border-top:1px solid #e5edf8;color:#365675;font-size:15px}
+.tone .t{margin:0}
+.explain{text-align:left;padding:5px 4px}
+.explain b,.tag{color:#095ab9;font-weight:700}
+.explain p{margin:4px 0 8px;line-height:1.56}
+.wave{display:flex;align-items:center;justify-content:center;gap:5px;height:92px}
+.wave i{border-radius:4px;width:6px;background:linear-gradient(#54b8f6,#1263ce)}
+footer{flex:none;background:white;padding:9px 14px calc(9px + var(--safe));box-shadow:0 -3px 17px #244f8010;border-top:1px solid var(--line)}
+footer button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:52px;padding:5px 10px;font-size:16px}
+footer svg{width:22px;height:22px}
+.audio{padding-bottom:9px;margin-bottom:9px;border-bottom:1px solid #e6eef8}
+.audio span{color:var(--muted);font-size:14px;margin-right:auto;margin-left:4px}
+.audio button[data-a=speed]{min-width:68px;background:#f0f5fb;color:#254770;border:0}
+.audio [data-a=play]{width:48%;background:linear-gradient(110deg,#115ac9,#097be2);color:white;border:none;font-size:18px}
+.move>*{flex:none}
+.move .act,.move small{flex:1;min-width:0}
+.move small{text-align:center;font-size:13px}
+.move .act{background:#deeeff;border:none;color:#0755aa}
+.move button[data-a=menu],.move button[data-a=back]{flex-direction:column;gap:1px;font-size:12px;padding:1px 5px;border:none;min-width:58px}
+.move button[data-a=menu]:first-child:last-child{flex:1}
+.left .audio,.left .move,.left .tools{flex-direction:row-reverse}
+.left .audio span{margin:0 4px 0 auto}
+dialog{width:min(100%,520px);max-width:100%;max-height:90dvh;padding:0;border:0;color:inherit;border-radius:24px 24px 0 0;margin:auto auto 0;background:white}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#09234277}
+dialog h2{margin:0;padding:18px 20px 12px}
+#hklist{padding:0 18px 12px;overflow:auto;overscroll-behavior:contain}
+#hklist small{font-size:12px;letter-spacing:.7px;margin:12px 0 4px;font-weight:600}
+.lesson{display:flex;align-items:center;text-align:left;width:100%;border:none;border-bottom:1px solid #e4edf7;border-radius:0;font-weight:500}
+.lesson.on{border-radius:14px;font-weight:700}
+.lesson span{margin-left:auto;font-size:13px}
+.tools{padding:10px 16px calc(10px + var(--safe));border-top:1px solid var(--line)}
+.tools button{flex:1;font-size:15px}
+.tools .act{background:var(--blue);color:white}
+@media(max-height:780px){header{height:44px}.mast{padding-bottom:10px}nav strong{font-size:22px}.sky{max-height:78px}main{padding:10px 14px}.soundcard{padding:6px 12px 10px}.soundcard .tone{padding-top:6px;margin-top:5px}h2{font-size:21px;margin:3px 0 9px}.sheet,.note{padding:10px;margin:6px 0}.han{font-size:58px}.audio{margin-bottom:5px;padding-bottom:5px}footer button{min-height:48px}.rail{padding:0 14px}.explain p{line-height:1.42}}
+@media(max-width:367px){footer{padding-inline:7px}.move,.audio{gap:4px}footer button{font-size:14px}.line button{font-size:13px}.audio span{font-size:12px}}
+@media(max-height:560px){.mast,.bar{display:none}.audio{margin:0;padding:0;border:none}.audio span{display:none}footer{display:flex;gap:6px}footer .audio button{min-width:52px;width:auto;font-size:14px}footer .move{flex:1}.move button[data-a=back]{min-width:42px}.left footer{flex-direction:row-reverse}main{padding-top:10px}.rail{padding-block:0}}
+#hknum[data-page="result"] .move button{flex-direction:row}
+#hknum[data-page="result"] .move{background:#e5f0ff;border-radius:16px}
+#hknum[data-page="result"] .move button{background:transparent;font-size:16px}
+#hknum[data-page="trace"] main:after,#hknum[data-page="listenTone"] main:after{margin:0}
+#hknum[data-page="trace"] main:before,#hknum[data-page="listenTone"] main:before{margin-top:auto;margin-bottom:auto}
+#hknum[data-page="trace"] main{padding-bottom:12px}
+#hknum[data-page="trace"] .pad{width:min(260px,76%,max(160px,calc(100dvh - 540px - var(--safe) - env(safe-area-inset-top))))}
+.sky{height:78px;width:36%;max-width:154px;object-position:right bottom}
+header button{display:flex;align-items:center;position:relative;z-index:1;text-shadow:0 1px 3px #13539c}
+.tools button{min-height:50px;padding:6px}
+#hknum.typing .mast,#hknum.typing .bar,#hknum.typing .rail{display:none}
+#hknum.typing main{padding-block:5px}
+#hknum.typing .han{font-size:40px}
+#hknum.typing main h2,#hknum.typing main p{display:none}
+#hknum.typing .grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:5px 0}
+#hknum.typing .grid button{min-width:0;padding:4px}
+@media(max-width:390px){nav strong{font-size:21px}.sky{width:33%}.mast{padding-inline:14px}.audio button[data-a=speed]{min-width:56px}.audio [data-a=play]{width:44%}.audio{gap:5px}}
+@media(max-width:540px) and (max-height:560px){footer{display:block}.audio{margin-bottom:5px}.audio span{display:block}.audio [data-a=play]{width:44%}.mast{display:block}.sky,nav{display:none}}
+@media(min-width:541px) and (max-height:560px){.mast{display:block;padding-bottom:0}nav,.sky{display:none}.audio [data-a=play]{width:auto}.move button[data-a=menu]{min-width:48px}footer{padding-block:4px}}
+@media(max-width:367px){.audio span{font-size:12px;margin-inline:0}.audio{gap:4px}.audio button[data-a=speed]{min-width:52px;padding-inline:5px}.move button[data-a=menu],.move button[data-a=back]{min-width:52px}.move button.act{padding-inline:4px}}
+@media(max-height:700px){.mast{padding-bottom:6px}.sky{max-height:65px}main{padding:8px 12px}.pad{margin-block:7px}#hkhelp{font-size:13px}}
 </style>
-<header><button class="bare" data-a="back" aria-label="Trở về">‹</button><b id="hkcap"></b><button class="bare" data-a="menu">Mục lục</button></header>
+<div class="mast">
+<header><span><b lang="zh-HK">港</b> Cantonese</span><button data-a="update">V3.5　↻ Cập nhật</button></header>
+<nav id="hkchap"></nav>
+<svg viewBox="0 0 180 106" class="sky" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+<circle cx="125" cy="43" r="28" fill="#ffe7a9"/>
+<path fill="#8bd2ff" opacity=".68" d="M0 91L69 59L97 67L147 45L181 52V106H0Z"/>
+<path fill="#1769bc" d="M0 97H17V72H26V64H39V80H46V42L53 31L60 42V88H77V65H86V82H155V59H168V77H180V106H0Z"/>
+<path fill="#104e99" d="M9 99H36V82H50V94H66V39L85 57V99H145V83H158V73H167V90H180V106H9Z"/>
+<path fill="none" stroke="#b4deff" stroke-width="1.5" d="M66 23V94L85 75L66 57L85 57L66 39M85 57L66 75L85 94M73 40V24M88 24q4 4 8 0M79 17q4 4 8 0"/>
+<path fill="#79c9fa" d="M0 100H180V106H0Z"/>
+<path stroke="#622b33" stroke-width="2" d="M125 40V96"/>
+<path fill="#ff7953" d="M122 42Q87 60 93 89L122 84ZM128 53L128 85L154 90Q150 66 128 53"/>
+<path stroke="#c8482f" fill="none" stroke-width="1.5" d="M99 64L122 56M94 76L122 69M129 65L144 71M129 75L150 81"/>
+<path fill="#102e5b" d="M84 91Q124 97 162 91L151 101H96Z"/>
+<path stroke="white" stroke-linecap="round" d="M41 103H73M114 104H136M155 102H170"/>
+</svg></div>
+<div id="hkstatus" role="status"></div>
+<div class="rail"><div id="hkcap"></div><div id="hkskip"></div></div>
 <div class="bar"><i id="hkbar"></i></div>
+<dialog id="hktoc" aria-labelledby="hktitle"><h2 id="hktitle">Mục lục</h2><div id="hklist"></div><div class="tools"><button id="hkhand" data-a="hand">Tay phải</button><button class="act" data-a="close">Đóng ×</button></div></dialog>
 <main id="hkbody"></main>
 <div id="hkmsg" role="status"></div>
-<footer id="hkfoot"></footer><small style="text-align:center;padding:0 0 10px;font-size:12px">V3.3 · Âm mẫu CanCLID / Jyutping.org</small>
-</div>
+<footer id="hkfoot"></footer></div>
 <!-- Audio samples from https://github.com/CanCLID/jyutping.org/public/audio · MIT License  Copyright (c) 2025 粵語計算語言學基礎建設組 (CanCLID)  Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:  The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.  -->
 <script>
 (()=>{
@@ -75,7 +164,7 @@ function stop(){gen++;try{src?.stop()}catch{}try{src?.pause()}catch{}src=null}
 async function play(){
  if(!cue)return
  stop();let id=gen,key=cue; $('msg').textContent=''
- const ok=()=>{if(gen!==id)return;heard=true;if(mode==='ear'&&$('reveal'))$('reveal').disabled=false}
+ const ok=()=>{if(gen!==id)return;heard=true;}
  try{
  ac??=new (window.AudioContext||window.webkitAudioContext)();await ac.resume()
  if(!cache[key]){
@@ -115,12 +204,12 @@ function pickTone(i){
  if(!heard){$('msg').textContent='Bấm Nghe trước khi chọn.';return}
  marked=true;let n=drill[turn],ok=i===n;if(!ok&&!wrong.includes(n))wrong.push(n)
  $('tonefb').innerHTML=note((ok?'<b class="good">Đúng rồi.</b>':'<b class="bad">Bạn chọn '+i+' · '+names[i-1]+'.</b>')+' Mẫu vừa nghe là <b>si'+n+'</b> · '+names[n-1]+'.'+curve(n))
- foot.insertAdjacentHTML('beforeend',bt('moreTone','Tiếp','act'))
+ requestAnimationFrame(()=>body.scrollTop=body.scrollHeight);controls('moreTone',turn+1===drill.length?'Xem kết quả':'Âm kế tiếp →')
 }
 function nextTone(){
  if(!marked)return
  if(++turn<drill.length)return nav('listenTone')
- mode='toneDone';save();screen('Phân biệt thanh',100,title('Nhớ đúng '+(drill.length-wrong.length)+' / '+drill.length)+(wrong.length?note('Cần nghe lại '+wrong.map(n=>'si'+n).join(', ')+'.')+bt('retryTone','Ôn riêng thanh còn lẫn','wide'):'<p class="mid">Bạn đã nhận ra tất cả các mẫu trong lượt này.</p>')+bt('testTone','Đảo thứ tự và thử lại','wide bare'),'','first','Tới số 1–3')
+ mode='toneDone';save();screen('Phân biệt thanh',100,title('Nhớ đúng '+(drill.length-wrong.length)+' / '+drill.length)+(wrong.length?note('Cần nghe lại '+wrong.map(n=>'si'+n).join(', ')+'.')+bt('retryTone','Ôn riêng thanh còn lẫn','wide'):'<p class="mid">Bạn đã nhận ra tất cả các mẫu trong lượt này.</p>')+bt('testTone','Đảo thứ tự và thử lại','wide bare'),'','first','Bài 04 · Số 1–3 →')
 }
 let saved=false, resume=null
 const storageKey='cantonese.hongkong.v3.2'
@@ -144,33 +233,85 @@ function restore(){
 }
 function info(){return '<small class="mid">'+(saved?'Đã lưu trên thiết bị này.':'Kết quả chỉ giữ khi trang đang mở.')+'</small>'}
 let mode='zero',tone=1,idx=0,stroke=0,showModel=true,order=[],q=0,marked=false,pen=[],history=[],checks={ear:[],spell:[],write:[]},again=false
-function screen(caption,percent,html,sound='',action='',label='Tiếp'){
- stop();cue=sound;heard=false;marked=false;$('cap').textContent=caption;$('bar').style.width=percent+'%';body.innerHTML=html;$('msg').textContent=''
- foot.innerHTML=(cue?bt('play','Nghe',action?'on':'act')+bt('speed',slow?'0,78×':'1×','bare'):'')+(action?bt(action,label,'act'):'')
+const units=['Đọc Jyutping','Sáu thanh điệu','Phân biệt thanh','Số 1–3','Số 4–6','Nghe và viết chữ','Gõ Jyutping','Nhìn số, viết chữ','Kết quả']
+function unit(){
+ if(['zero','ping','decode'].includes(mode))return 0
+ if(['intro','tones'].includes(mode))return 1
+ if(['listenTone','toneDone'].includes(mode))return 2
+ if(['echo','learn','trace','compare','checkpoint'].includes(mode))return idx<3?3:4
+ return {ear:5,spell:6,write:7,result:8}[mode]
 }
-function nav(m,i=idx){mode=m;idx=i;draw();window.scrollTo(0,0)}
+function jump(n){
+ if(n===0)return nav('zero',0)
+ if(n===1){tone=1;return nav('intro',0)}
+ if(n===2)return startTone()
+ if(n===3||n===4)return nav('echo',n===3?0:3)
+ if(n===8)return nav('result')
+ if(n>=5&&n<8)return begin(['ear','spell','write'][n-5])
+}
+function contents(){
+ stop()
+ $('list').innerHTML=units.map((s,i)=>(['NỀN TẢNG','','LUYỆN NGHE','SỐ ĐẾM','','ÔN TẬP','','','TIẾN ĐỘ'][i]?'<small>'+['NỀN TẢNG','','LUYỆN NGHE','SỐ ĐẾM','','ÔN TẬP','','','TIẾN ĐỘ'][i]+'</small>':'')+bt('go'+i,(i<5?'0'+(i+1)+'　':'')+s+'<span>'+(i===unit()?'Đang mở':'›')+'</span>','lesson'+(i===unit()?' on':''))).join('')+info()+'<small>Âm mẫu CanCLID / Jyutping.org</small>'
+ $('toc').showModal()
+ $('list').querySelector('.on')?.scrollIntoView({block:'nearest'})
+}
+function layout(caption,percent){
+ let n=unit(),name=n<5?'Bài 0'+(n+1)+' / 05':n<8?'Ôn tập '+(n-4)+' / 3':'Tiến độ'
+ $('chap').innerHTML='<div><small>'+name+'</small><strong>'+units[n]+'</strong></div>'; $('skip').innerHTML=(n<8?bt('go'+(n+1),n<4?'Bài sau →':n===4?'Ôn tập →':n===7?'Kết quả →':'Phần sau →'):'')
+ let k=['zero','ping','decode'].indexOf(mode),j=['echo','learn','trace'].indexOf(mode)
+ if(k>=0){caption=['Âm đầu · jyut6','Âm sau · ping3','Ghép hai âm'][k];percent=(k+1)*100/3}
+ if(n===1){caption=mode==='intro'?'1/2 · Ký hiệu thanh':'2/2 · Đường cao độ';percent=mode==='intro'?50:100}
+ if(j>=0){caption='Số '+(idx+1)+' · '+['Nghe và nhắc lại','Nhận mặt chữ','Tập viết'][j];percent=(idx%3*3+j+1)*10}
+ if(['compare','checkpoint'].includes(mode)){caption='Tổng kết bài';percent=100}
+ if(labels[mode])caption='Câu '+(q+1)+' / '+order.length
+ if(mode==='result')caption='Số 1–6'
+ $('cap').textContent=caption;$('bar').style.width=percent+'%'
+}
+const icon=d=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>'
+const speaker=icon('M3 9H7L12 5V19L7 15H3ZM16 8Q20 12 16 16M19 5Q25 12 19 19')
+let leftHand=false
+try{leftHand=localStorage.getItem('ct.hand')==='left'}catch{}
+function hand(){
+ root.classList.toggle('left',leftHand)
+ $('hand').textContent='Tay thuận · '+(leftHand?'Trái':'Phải')
+ $('hand').setAttribute('aria-label','Đổi sang tay '+(leftHand?'phải':'trái'))
+}
+hand()
+function controls(action='',label='Tiếp',hint=''){
+ const audio=cue?'<div class="audio"><span>Tốc độ</span>'+bt('speed',slow?'0,78×':'1×')+bt('play',speaker+'Nghe')+'</div>':''
+ const prev=mode==='zero'||mode==='result'?'':bt('back',icon('M15 5L8 12L15 19')+'Trước')
+ const menu=bt('menu',icon('M8 6H21M8 12H21M8 18H21M3 6H3.2M3 12H3.2M3 18H3.2')+'Mục lục')
+ foot.innerHTML=audio+'<div class="move">'+menu+prev+(action==='menu'?'':action?bt(action,label,'act'):'<small>'+hint+'</small>')+'</div>'
+}
+function screen(caption,percent,html,sound='',action='',label='Tiếp'){
+ root.dataset.page=mode;stop();cue=sound;heard=false;marked=false;layout(caption,percent);body.innerHTML=html;body.scrollTop=0;$('msg').textContent=''
+ controls(action,label,mode==='decode'?'Chọn một đáp án':mode==='listenTone'?'Nghe rồi chọn thanh':'')
+}
+function nav(m,i=idx){$('status').textContent='';mode=m;idx=i;draw();window.scrollTo(0,0)}
 function draw(){
  save()
  if(mode==='zero'||mode==='ping'){
  const left=mode==='zero'
- return screen('Bài 0　·　'+(left?'1':'2')+'/3',left?12:50,'<div class="tag">CANTONESE　／　V3.3</div>'+title('Jyutping đọc ra sao?')+'<div class="sheet"><div class="han" lang="zh-HK">'+(left?'<em>粵</em>拼':'粵<em>拼</em>')+'</div>'+jp(left?'jyut6':'ping3')+curve(left?6:3)+'<small>'+(left?'Thanh 6 · ngang hơi thấp':'Thanh 3 · ngang vừa')+'</small></div>'+(left?'<p><b>j + yut</b> · Bắt đầu như y trong “yêu”. Giữ lưỡi ở tư thế i, tròn môi như ü trong tiếng Đức. Dừng gọn ở t.</p>':'<p><b>p + ing</b> · Bật hơi nhẹ ở p. Đặt bàn tay trước miệng để cảm nhận luồng hơi. Kết thúc bằng ng.</p>')+'<small>Nghe riêng chữ màu xanh, rồi nhắc lại.</small>',left?'jyut6':'ping3',left?'ping':'decode',left?'Âm sau':'Ghép lại')
+ const key=left?'jyut6':'ping3'
+ const sample='<div class="soundcard"><div class="han" lang="zh-HK">'+(left?'<em>粵</em><span>拼</span>':'<span>粵</span><em>拼</em>')+'</div>'+jp(key)+'<div class="tone">'+curve(left?6:3)+(left?'Thanh 6 · ngang thấp':'Thanh 3 · ngang vừa')+'</div></div>'
+ const tip=left?'Bắt đầu bằng âm y trong “yêu”. Giữ lưỡi như khi nói i, tròn môi như ü trong tiếng Đức. Dừng gọn ở t.':'Bật hơi nhẹ ở p. Đặt bàn tay trước miệng để cảm nhận luồng hơi. Kết thúc bằng ng.'
+ return screen('',0,sample+'<div class="explain"><b>'+(left?'j + yut':'p + ing')+'</b><p>'+tip+'</p><small>Nghe chữ màu xanh rồi nhắc lại.</small></div>',key,left?'ping':'decode',left?'Âm tiếp theo →':'Ghép hai âm →')
  }
  if(mode==='decode')return screen('Bài 0　·　3/3',100,title('Bạn thử đọc cả tên')+han('粵拼')+'<div class="sheet">'+jp('jyut6')+'　'+jp('ping3')+'</div><p>Jyutping là cách ghi âm tiếng Quảng Đông bằng chữ cái và số. Khi đọc, giữ âm đầu thấp hơn âm sau một chút.</p>'+note('Trong jyut6, số 6 cho bạn biết điều gì?')+row(bt('bad6','Sáu nét')+bt('right6','Thanh điệu'))+'<p id="hkwhy" role="status"></p>')
  if(mode==='listenTone')return toneScreen()
- if(mode==='checkpoint')return screen('Tự nhớ lại',100,title('Cùng thanh, khác số')+'<div class="sheet">'+row('<div>'+han('二')+jp('ji6')+'</div><div>'+han('六')+jp('luk6')+'</div>')+'</div><p>Hai tiếng cùng ở thanh 6. Với ji6, bạn có thể giữ âm i. Với luk6, phải đóng âm k thật gọn.</p>'+note('Lượt sau, nghe rồi viết từ trí nhớ. Chữ sẽ hiện lên để bạn tự so. Nếu không nghe được, chọn Mục lục để tập nhìn chữ.') ,'','ear','Bắt đầu')
- if(mode==='echo')return screen('Nghe và nhắc lại',12+idx*12,title('Khoan nhìn mặt chữ')+'<div class="sheet"><div class="han">♪</div><b>Nghe một tiếng rồi bắt chước.</b><p class="mid">Ngân theo cao độ trước. Lần sau, để ý môi và lưỡi lúc kết thúc.</p></div><small>Bấm Xem chữ khi bạn muốn đối chiếu.</small>',words[idx][1],'learn','Xem chữ')
+ if(mode==='checkpoint')return screen('Tự nhớ lại',100,title('Cùng thanh, khác số')+'<div class="sheet">'+row('<div>'+han('二')+jp('ji6')+'</div><div>'+han('六')+jp('luk6')+'</div>')+'</div><p>Hai tiếng cùng ở thanh 6. Với ji6, bạn có thể giữ âm i. Với luk6, phải đóng âm k thật gọn.</p>'+note('Lượt sau, nghe rồi viết từ trí nhớ. Chữ sẽ hiện lên để bạn tự so. Nếu không nghe được, chọn Mục lục để tập nhìn chữ.') ,'','ear','Ôn nghe viết →')
+ if(mode==='echo')return screen('Nghe và nhắc lại',12+idx*12,title('Khoan nhìn mặt chữ')+'<div class="sheet"><div class="wave" aria-hidden="true">'+[9,20,38,22,49,68,40,22,56,76,42,24,44,32,16,9].map(v=>'<i style="height:'+v+'px"></i>').join('')+'</div><b>Nghe một tiếng rồi bắt chước.</b><p class="mid">Ngân theo cao độ trước. Lần sau, để ý môi và lưỡi lúc kết thúc.</p></div><small>Nghe lại tùy thích, rồi bấm Xem chữ.</small>',words[idx][1],'learn','Xem chữ')
  
  const [h,x,v,parts,hint,ink,paths]=words[idx],d=Number(x.at(-1))
- if(mode==='intro')return screen('港　·　Cantonese V3',0,'<div class="tag">NỀN TẢNG　/　01</div>'+title('Số nào là số hai?')+'<div class="sheet">'+han('二')+jp('ji6')+curve(6)+'<b>Hai · thanh 6</b></div><p>Chữ <b>二</b> nghĩa là hai. Đọc phần <b>ji</b> bằng giọng ngang hơi thấp. Số <b>6</b> chỉ cách đặt giọng, bạn không đọc thêm “sáu”.</p>','ji6','tones','Sáu thanh')
- if(mode==='tones')return screen('Âm và thanh',8,title('Một âm, sáu thanh')+'<small>Chọn một thanh rồi bấm Nghe.</small><div class="grid">'+tones.map((_,i)=>bt('tone'+(i+1),'si'+(i+1)+curve(i+1),tone===i+1?'on':'')).join('')+'</div>'+note('<b>Thanh '+tone+' · '+names[tone-1]+'</b><br>'+['Giữ giọng cao đều. So với si3 ở giữa.','Bắt đầu dưới mức giữa rồi lên cao. So điểm cuối với si5.','Giữ giọng ngang ở giữa. So với si6.','Hạ giọng về vùng thấp. So với si6 nằm ngang.','Từ vùng thấp nâng tới giữa. Thanh 2 kết thúc cao hơn.','Giữ đều dưới mức giữa. Đừng hạ dần như thanh 4.'][tone-1])+'<p>Trái sang phải là thời gian. Đường càng cao, giọng càng cao.</p>','si'+tone,'testTone','Thử nghe')
+ if(mode==='intro')return screen('港　·　Cantonese V3',0,title('Số nào là số hai?')+'<div class="sheet">'+han('二')+jp('ji6')+curve(6)+'<b>Hai · thanh 6</b></div><p>Chữ <b>二</b> nghĩa là hai. Đọc phần <b>ji</b> bằng giọng ngang hơi thấp. Số <b>6</b> chỉ cách đặt giọng, bạn không đọc thêm “sáu”.</p>','ji6','tones','Xem biểu đồ →')
+ if(mode==='tones')return screen('Âm và thanh',8,title('Một âm, sáu thanh')+'<small>Chọn một thanh rồi bấm Nghe.</small><div class="grid">'+tones.map((_,i)=>bt('tone'+(i+1),'si'+(i+1)+curve(i+1),tone===i+1?'on':'')).join('')+'</div>'+note('<b>Thanh '+tone+' · '+names[tone-1]+'</b><br>'+['Giữ giọng cao đều. So với si3 ở giữa.','Bắt đầu dưới mức giữa rồi lên cao. So điểm cuối với si5.','Giữ giọng ngang ở giữa. So với si6.','Hạ giọng về vùng thấp. So với si6 nằm ngang.','Từ vùng thấp nâng tới giữa. Thanh 2 kết thúc cao hơn.','Giữ đều dưới mức giữa. Đừng hạ dần như thanh 4.'][tone-1])+'<p>Trái sang phải là thời gian. Đường càng cao, giọng càng cao.</p>','si'+tone,'testTone','Bài 03 · Nghe →')
  if(mode==='learn')return screen('Số '+(idx<3?'1–3':'4–6')+'　·　'+(idx%3+1)+'/3',12+idx*12,'<div class="tag">ĐỌC　·　'+v.toUpperCase()+'</div>'+han(h)+'<div class="dots">'+('<i></i>'.repeat(idx+1))+'</div>'+jp(x)+'<div class="sheet">'+row('<b>'+parts+'</b>'+curve(d)+'<b>Thanh '+d+'</b>')+'<small>'+names[d-1]+'</small></div><p>'+hint+'</p><details><summary>Bạn đã biết chữ này</summary><p><b>'+links[idx][0]+' · '+links[idx][1]+'</b></p><p>'+links[idx][2]+'</p><small>Quan Thoại · '+links[idx][3]+' (Pinyin)</small></details>',''+x,'trace','Viết nét')
  if(mode==='trace'){
  stroke=0;showModel=true;pen=[]
- screen('Tập viết　·　'+v,18+idx*12,title(h+'　'+x)+'<small>'+ink+'</small>'+pad()+row(bt('step','Từng nét')+bt('hide','Ẩn mẫu')+bt('clear','Xóa'))+'<small id="hkhelp">Viết lên mẫu nhạt, rồi ẩn mẫu và viết lại.</small>',x,'next',idx===5?'So sánh':idx===2?'So sánh':'Số kế')
+ screen('Tập viết　·　'+v,18+idx*12,title(h+'　'+x)+'<small>'+ink+'</small>'+pad()+row(bt('step','Từng nét')+bt('hide','Ẩn mẫu')+bt('erase','Lùi nét'))+'<small id="hkhelp">Viết lên mẫu nhạt. Ẩn mẫu để xem riêng nét của bạn.</small>',x,'next',idx===5?'So sánh':idx===2?'So sánh':'Số kế →')
  initPad();return
  }
- if(mode==='compare')return screen('Dừng một chút',47,title('Nét và thanh khác nhau')+'<div class="sheet">'+['一　jat1','二　ji6','三　saam1'].map((s,i)=>row('<b>'+s+'</b>'+curve(i===1?6:1)+'<span>'+(i+1)+' nét</span>')).join('')+'</div><p>一 và 三 cùng thanh 1 dù số nét khác nhau. Với 二, số nét bằng hai nhưng số thanh là sáu.</p>'+note('Đến 四, bạn sẽ thấy chữ chỉ số bốn lại có năm nét. Hãy nhớ hình của từng chữ.'),'','second','Học 4–6')
- if(mode==='menu')return screen('Cantonese　·　V3.3',0,title('Học theo từng bước')+info()+(resume?bt('resume','Học tiếp','wide act'):'')+bt('zero','00　Jyutping đọc ra sao?','wide')+bt('intro','01　Âm và số thanh','wide')+bt('tones','02　Sáu thanh trên cùng âm si','wide')+bt('testTone','03　Thử nghe sáu thanh','wide')+'<div class="grid">'+words.map(([a,b],i)=>bt('word'+i,a+'　'+b)).join('')+'</div>'+bt('ear','Nghe → viết chữ','wide')+bt('spell','Nhìn chữ → ghi Jyutping','wide')+bt('write','Nhìn số → viết chữ','wide')+bt('result','Xem kết quả','wide bare')+bt('update','↻ Kiểm tra cập nhật','wide'))
+ if(mode==='compare')return screen('Dừng một chút',47,title('Nét và thanh khác nhau')+'<div class="sheet">'+['一　jat1','二　ji6','三　saam1'].map((s,i)=>row('<b>'+s+'</b>'+curve(i===1?6:1)+'<span>'+(i+1)+' nét</span>')).join('')+'</div><p>一 và 三 cùng thanh 1 dù số nét khác nhau. Với 二, số nét bằng hai nhưng số thanh là sáu.</p>'+note('Đến 四, bạn sẽ thấy chữ chỉ số bốn lại có năm nét. Hãy nhớ hình của từng chữ.'),'','second','Bài 05 · Số 4–6 →')
  if(mode==='result')return result()
  quiz()
 }
@@ -180,21 +321,26 @@ function model(){
 }
 function initPad(){
  model();const c=$('paper'),g=c.getContext('2d');g.lineWidth=18;g.lineJoin=g.lineCap='round';g.strokeStyle='#163a62'
- let active=null
+ let active=null;const strokes=[]
  const point=e=>{const r=c.getBoundingClientRect();return [(e.clientX-r.left)*500/r.width,(e.clientY-r.top)*500/r.height]}
- c.onpointerdown=e=>{if(active!==null||marked)return;e.preventDefault();active=e.pointerId;c.setPointerCapture(active);const p=point(e);pen.push(p);g.beginPath();g.moveTo(...p);g.lineTo(p[0]+.2,p[1]);g.stroke()}
- c.onpointermove=e=>{if(active!==e.pointerId)return;g.lineTo(...point(e));g.stroke()}
+ c.onpointerdown=e=>{if(active!==null||marked)return;e.preventDefault();active=e.pointerId;c.setPointerCapture(active);const p=point(e);pen.push(p);strokes.push([p]);g.beginPath();g.moveTo(...p);g.lineTo(p[0]+.2,p[1]);g.stroke()}
+ c.onpointermove=e=>{if(active!==e.pointerId)return;const p=point(e);strokes.at(-1).push(p);g.lineTo(...p);g.stroke()}
+ c.undoStroke=()=>{if(active!==null||marked)return
+ strokes.pop();pen.pop();g.clearRect(0,0,500,500)
+ for(const line of strokes){let [x,y]=line[0];g.beginPath();g.moveTo(x,y);g.lineTo(x+.2,y);for(const p of line)g.lineTo(...p);g.stroke()}
+ }
+ c.resetStrokes=()=>{strokes.length=0}
  c.onlostpointercapture=c.onpointerup=c.onpointercancel=e=>{if(active===e.pointerId)active=null}
 }
-function clearPad(){pen=[];$('paper').getContext('2d').clearRect(0,0,500,500)}
+function clearPad(){pen=[];$('paper').resetStrokes();$('paper').getContext('2d').clearRect(0,0,500,500)}
 function mix(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 const labels={ear:'Nghe → viết chữ',spell:'Chữ → Jyutping',write:'Số → viết chữ'}
 function begin(m,redo=false){again=redo;order=mix(words.map((_,i)=>i).filter(i=>!redo||checks[m][i]!==true));if(!order.length)return nav('result');q=0;nav(m,order[0])}
 function quiz(){
  const sp=mode==='spell',ear=mode==='ear'
  pen=[];stroke=0;showModel=false
- screen(labels[mode]+'　'+(q+1)+'/'+order.length,100*q/order.length,sp?title('Bạn đọc chữ này thế nào?')+han(words[idx][0])+'<p class="mid">Tự đọc trước. Gõ cả âm và số thanh.</p><input id="hkinput" maxlength="15" aria-label="Nhập Jyutping có số thanh" placeholder="Jyutping" autocorrect="off" autocapitalize="none" spellcheck="false"><div class="grid">'+[1,2,3,4,5,6].map(n=>bt('num'+n,n)).join('')+'</div>':title(ear?'Bạn nghe số nào?':'Viết số '+(idx+1)+' bằng chữ Hán')+'<small>'+(ear?'Bấm Nghe rồi viết từ trí nhớ.':'Nhớ hình chữ trước khi đặt bút.')+'</small>'+pad()+row(bt('undo','Viết lại','bare')+bt('skip','Chưa nhớ','bare')),'', 'reveal',sp?'Kiểm tra':'Đối chiếu')
- if(ear){cue=words[idx][1];foot.innerHTML=bt('play','Nghe','act')+bt('speed',slow?'0,78×':'1×','bare')+'<button id="hkreveal" data-a="reveal" disabled>Đối chiếu</button>'}
+ screen(labels[mode]+'　'+(q+1)+'/'+order.length,100*q/order.length,sp?title('Bạn đọc chữ này thế nào?')+han(words[idx][0])+'<p class="mid">Tự đọc trước. Gõ cả âm và số thanh.</p><input id="hkinput" maxlength="15" aria-label="Nhập Jyutping có số thanh" placeholder="Jyutping" autocorrect="off" autocapitalize="none" spellcheck="false"><div class="grid">'+[1,2,3,4,5,6].map(n=>bt('num'+n,n)).join('')+'</div>':title(ear?'Bạn nghe số nào?':'Viết số '+(idx+1)+' bằng chữ Hán')+'<small>'+(ear?'Bấm Nghe rồi viết từ trí nhớ.':'Nhớ hình chữ trước khi đặt bút.')+'</small>'+pad()+row(bt('erase','Lùi nét','bare')+bt('undo','Viết lại','bare')+bt('skip','Chưa nhớ','bare')),'', 'reveal',sp?'Kiểm tra':'Đối chiếu')
+ if(ear){cue=words[idx][1];controls('reveal','Đối chiếu')}
  if(sp){$('input').onkeydown=e=>{if(e.key==='Enter'&&!marked)reveal(false)};body.insertAdjacentHTML('beforeend',bt('skip','Chưa nhớ','bare'))}else initPad()
 }
 function reveal(skip){
@@ -216,7 +362,7 @@ function reveal(skip){
  body.insertAdjacentHTML('beforeend',note('Mẫu '+paths.length+' nét · Bạn viết '+n+' nét. '+ink)+(skip?'':row(bt('miss','Cần ôn')+bt('pass','Tự viết đúng','on'))))
  if(skip){checks[mode][idx]=false;save()}
  }
- foot.innerHTML=bt('play','Nghe','on')+bt('speed',slow?'0,78×':'1×','bare')+((skip||sp)?bt('forward','Tiếp','act'):'')
+ if(sp)body.scrollTop=0;else requestAnimationFrame(()=>body.scrollTop=body.scrollHeight);controls(skip||sp?'forward':'',q+1<order.length?'Câu tiếp →':again||mode==='write'?'Xem kết quả':'Phần tiếp →','Tự đánh giá phía trên')
 }
 function forward(){
  if(++q<order.length)return nav(mode,order[q])
@@ -226,25 +372,27 @@ function forward(){
 function result(){
  let html=title('Bạn còn nhớ chữ nào?')+'<small>Máy kiểm tra phần gõ Jyutping.<br>Hai cột viết do bạn tự đối chiếu.</small><div class="check">'+row('<b>Chữ</b><b>Nghe<br>viết</b><b>Gõ<br>âm</b><b>Nhìn số<br>viết</b>')+words.map(([h],i)=>row('<b>'+h+'</b>'+Object.keys(labels).map(k=>checks[k][i]===true?'<span class="good">Đạt</span>':checks[k][i]===false?'<span class="bad">Ôn</span>':'<span>—</span>').join(''))).join('')+'</div>'
  for(const k in labels){let n=words.filter((_,i)=>checks[k][i]!==true).length;if(n)html+=bt('redo'+k,labels[k]+' · '+n+' chữ','wide')}
- screen('Kết quả · V3.3',100,html+info()+'<small class="mid">— Chưa thử · Ngày mai thử lại trước khi xem mẫu.</small>','','menu','Mục lục')
+ screen('Kết quả · V3.5',100,html+info()+'<small class="mid">— Chưa thử · Ngày mai thử lại trước khi xem mẫu.</small>','','menu','Mục lục')
 }
 root.addEventListener('click',async e=>{
  const el=e.target.closest('button[data-a]');if(!el||el.disabled)return
  const a=el.dataset.a
  if(a==='update'){
+ $('status').textContent='Đang kiểm tra…'
  el.disabled=true
- try{if(location.protocol==='file:'){$('msg').textContent='Mở bản trên GitHub Pages để kiểm tra cập nhật.';return}const url=new URL('./index.html',location.href);url.searchParams.set('refresh',Date.now());const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error();const data=await res.text();const build=data.match(/<meta name="hk-build" content="([\d.]+)"/)?.[1];if(!build)throw Error();if(build==='3.3.0')$('msg').textContent='Đang dùng bản mới nhất · V3.3';else if(confirm('Mở phiên bản '+build+'?'))location.replace(url.href)}catch{$('msg').textContent='Chưa kiểm tra được. Hãy thử lại sau.'}finally{el.disabled=false}
+ try{if(location.protocol==='file:'){$('status').textContent='Mở bản trên GitHub Pages để kiểm tra cập nhật.';return}const url=new URL('./index.html',location.href);url.searchParams.set('refresh',Date.now());const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error();const data=await res.text();const build=data.match(/<meta name="hk-build" content="([\d.]+)"/)?.[1];if(!build)throw Error();if(build==='3.5.0')$('status').textContent='Đang dùng bản mới nhất · V3.5';else if(confirm('Mở phiên bản '+build+'?'))location.replace(url.href);else $('status').textContent='Có bản mới '+build}catch{$('status').textContent='Chưa kiểm tra được. Hãy thử lại sau.'}finally{el.disabled=false}
  return
 }
-if(a==='play')return play()
+if(a==='play'){el.animate?.([{opacity:.62},{opacity:1}],{duration:380});return play()}
  if(a==='speed'){slow=!slow;save();el.textContent=slow?'0,78×':'1×';return}
- if(a==='resume'&&resume)return nav(resume.mode,resume.idx)
- if(a==='menu'&&mode==='menu'&&resume)return nav(resume.mode,resume.idx)
- if(a==='menu')return nav('menu')
+ if(a==='hand'){leftHand=!leftHand;hand();try{localStorage.setItem('ct.hand',leftHand?'left':'right')}catch{}return}
+ if(a==='menu')return contents()
+ if(a==='close')return $('toc').close()
+ if(a.startsWith('go')){let n=Number(a.slice(2));if($('toc').open)$('toc').close();if(n!==unit())jump(n);return}
  if(['zero','ping','decode','learn'].includes(a))return nav(a)
  if(a==='bad6'||a==='right6'){
  $('why').textContent=a==='bad6'?'Số nét thuộc về chữ viết. Hãy xem lại đường cao độ của jyut6.':'Đúng. Số sau mỗi âm tiết chỉ cách đặt giọng. Không đọc số thành tiếng.'
- foot.innerHTML=a==='right6'?bt('intro','Thử với số hai','act'):''
+ requestAnimationFrame(()=>body.scrollTop=body.scrollHeight);controls(a==='right6'?'intro':'','Bài 02 · Sáu thanh →','Thử chọn lại')
  return
  }
  if(a==='testTone')return startTone()
@@ -252,27 +400,33 @@ if(a==='play')return play()
  if(a.startsWith('pick'))return pickTone(+a.slice(4))
  if(a==='moreTone')return nextTone()
  if(a==='back'){
- if(mode==='zero')return nav('menu')
- if(mode==='ping'||mode==='menu')return nav('zero')
+ if(mode==='zero')return
+ if(mode==='ping')return nav('zero')
  if(mode==='decode')return nav('ping')
  if(mode==='intro')return nav('decode')
- if(mode==='listenTone'||mode==='toneDone')return nav('tones')
+ if(mode==='listenTone'&&turn>0){turn--;wrong=wrong.filter(n=>n!==drill[turn]);return nav('listenTone')}
+ if(mode==='toneDone'){turn=drill.length-1;wrong=wrong.filter(n=>n!==drill[turn]);return nav('listenTone')}
+ if(mode==='listenTone')return nav('tones')
  if(mode==='learn')return nav('echo')
- if(mode==='echo')return idx===3?nav('compare',2):idx?nav('trace',idx-1):nav('tones')
+ if(mode==='echo'&&idx===0&&drill.length){turn=drill.length-1;wrong=wrong.filter(n=>n!==drill[turn]);return nav('listenTone')}
+ if(mode==='echo')return idx===3?nav('compare',2):idx?nav('trace',idx-1):startTone()
  if(mode==='checkpoint')return nav('trace',5)
  if(mode==='trace')return nav('learn')
 
  if(mode==='tones')return nav('intro')
  if(mode==='compare')return nav('trace',2)
  if(labels[mode]&&q>0){q--;return nav(mode,order[q])}
- return nav('menu')
+ if(mode==='ear')return nav('checkpoint',5)
+ if(mode==='result')return contents()
+ return jump(unit()-1)
  }
  if(a==='intro'||a==='tones'||a==='trace'||a==='result')return nav(a)
  if(a.startsWith('tone')){tone=+a.slice(4);return draw()}
  if(a.startsWith('word'))return nav('learn',+a.slice(4))
  if(a==='first'||a==='second')return nav('echo',a==='first'?0:3)
- if(a==='step'){clearPad();showModel=true;stroke=stroke%words[idx][6].length+1;model();$('help').textContent='Nét '+stroke+' / '+words[idx][6].length+' tô xanh đậm.';body.querySelector('[data-a=hide]').textContent='Ẩn mẫu';return}
- if(a==='hide'){showModel=!showModel;stroke=0;if(!showModel)clearPad();model();el.textContent=showModel?'Ẩn mẫu':'Hiện mẫu';$('help').textContent=showModel?'So nét của bạn với mẫu nhạt.':'Thử viết lại từ trí nhớ.';return}
+ if(a==='step'){showModel=true;stroke=stroke%words[idx][6].length+1;model();$('help').textContent='Nét '+stroke+' / '+words[idx][6].length+' tô xanh đậm.';body.querySelector('[data-a=hide]').textContent='Ẩn mẫu';return}
+ if(a==='hide'){showModel=!showModel;stroke=0;model();el.textContent=showModel?'Ẩn mẫu':'Hiện mẫu';$('help').textContent=showModel?'So nét của bạn với mẫu nhạt.':'Bạn có thể viết khi không có mẫu.';return}
+ if(a==='erase')return $('paper').undoStroke()
  if(a==='clear'||a==='undo')return clearPad()
  if(a==='next')return idx===2?nav('compare'):idx===5?nav('checkpoint'):nav('echo',idx+1)
  if(a in labels)return begin(a)
@@ -282,6 +436,15 @@ if(a==='play')return play()
  if(a==='pass'||a==='miss'){checks[mode][idx]=a==='pass';return forward()}
  if(a==='forward')forward()
 })
+$('toc').addEventListener('click',e=>{if(e.target===$('toc')&&e.clientY<$('toc').getBoundingClientRect().top)$('toc').close()})
+if(window.visualViewport){
+ const fit=()=>{const v=window.visualViewport;if(v.scale!==1)return
+ const keyboard=document.activeElement?.id==='hkinput'&&v.height<window.innerHeight-100
+ root.classList.toggle('typing',keyboard);root.style.height=keyboard?v.height+'px':''
+ if(keyboard)requestAnimationFrame(()=>$('input')?.scrollIntoView({block:'center'}))}
+ window.visualViewport.addEventListener('resize',fit)
+ root.addEventListener('focusout',()=>requestAnimationFrame(fit))
+}
 restore()
 draw()
 })()
